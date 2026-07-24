@@ -66,6 +66,23 @@ The analysis process included:
 
 ![Quantity vs Price Scatter](images/quantity_vs_price_scatter.png)
 
+## Power BI Dashboard
+
+An interactive Power BI dashboard was created to analyze sales performance and customer behavior.
+
+### Dashboard Pages
+
+#### Sales Overview
+
+![Sales Overview](images/sales_overview.png)
+
+#### Customer Analysis
+
+![Customer Analysis](images/customer_analysis.png)
+
+#### Sales Performance Analysis
+
+![Sales Performance](images/sales_performance.png)
 
 ## Conclusion
 
